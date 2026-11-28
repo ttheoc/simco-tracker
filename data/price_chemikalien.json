@@ -3,68 +3,68 @@
 		{
 			"resourceId": 17,
 			"quality": 0,
-			"datetime": "2026-11-27T16:02:33.71554Z",
-			"price": 16.5
+			"datetime": "2026-11-28T14:54:48.318406Z",
+			"price": 16.6
 		},
 		{
 			"resourceId": 17,
 			"quality": 1,
-			"datetime": "2026-11-27T15:53:04.452297Z",
-			"price": 16.6
+			"datetime": "2026-11-28T14:59:53.573218Z",
+			"price": 16.3
 		},
 		{
 			"resourceId": 17,
 			"quality": 2,
-			"datetime": "2026-11-27T16:04:51.700321Z",
-			"price": 16.6
-		},
-		{
-			"resourceId": 17,
-			"quality": 3,
-			"datetime": "2026-11-27T15:33:28.402388Z",
+			"datetime": "2026-11-28T14:58:38.03961Z",
 			"price": 16.7
 		},
 		{
 			"resourceId": 17,
-			"quality": 4,
-			"datetime": "2026-11-27T15:54:28.587983Z",
+			"quality": 3,
+			"datetime": "2026-11-28T15:00:00.413058Z",
 			"price": 16.8
 		},
 		{
 			"resourceId": 17,
-			"quality": 5,
-			"datetime": "2026-11-27T15:46:59.452333Z",
-			"price": 16.9
-		},
-		{
-			"resourceId": 17,
-			"quality": 6,
-			"datetime": "2026-11-27T14:48:09.318714Z",
+			"quality": 4,
+			"datetime": "2026-11-28T13:38:01.922842Z",
 			"price": 17
 		},
 		{
 			"resourceId": 17,
+			"quality": 5,
+			"datetime": "2026-11-28T14:58:11.921051Z",
+			"price": 17
+		},
+		{
+			"resourceId": 17,
+			"quality": 6,
+			"datetime": "2026-11-28T13:21:04.533809Z",
+			"price": 17.1
+		},
+		{
+			"resourceId": 17,
 			"quality": 7,
-			"datetime": "2026-11-27T12:04:48.619675Z",
-			"price": 17.3
+			"datetime": "2026-11-28T14:07:01.065333Z",
+			"price": 17.2
 		},
 		{
 			"resourceId": 17,
 			"quality": 8,
-			"datetime": "2026-11-26T02:56:17.60985Z",
-			"price": 17.5
+			"datetime": "2026-11-27T22:06:00.160638Z",
+			"price": 17.4
 		},
 		{
 			"resourceId": 17,
 			"quality": 9,
-			"datetime": "2026-11-27T06:41:45.953173Z",
+			"datetime": "2026-11-27T17:44:13.10832Z",
 			"price": 17.6
 		},
 		{
 			"resourceId": 17,
 			"quality": 10,
-			"datetime": "2026-11-26T23:19:12.522682Z",
-			"price": 17.6
+			"datetime": "2026-11-28T04:00:34.065591Z",
+			"price": 17.5
 		},
 		{
 			"resourceId": 17,
