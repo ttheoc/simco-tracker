@@ -11,9 +11,9 @@
 		"dateReset": "0001-01-01T00:00:00Z",
 		"country": "DE",
 		"rank": 392,
-		"evaRank": 24351,
+		"evaRank": 24183,
 		"rating": "AAA",
-		"value": 1064195359,
+		"value": 1067971124,
 		"buildingValue": 17964150,
 		"totalBuildings": 18,
 		"workers": 21300,
@@ -25,6 +25,6 @@
 			"L": 16,
 			"y": 1
 		},
-		"updatedAt": "2026-11-28T00:00:00Z"
+		"updatedAt": "2026-11-29T00:00:00Z"
 	}
 }
