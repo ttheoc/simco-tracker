@@ -146,8 +146,8 @@
 					"modeledUnitsSoldAnHour": 10,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 513.8849375547903,
-					"saturation": 1.336242520987347,
+					"averagePrice": 514.3112493281117,
+					"saturation": 1.3303687303961265,
 					"salesWages": 138
 				}
 			]
@@ -196,8 +196,8 @@
 					"modeledUnitsSoldAnHour": 10,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 77.52041197802767,
-					"saturation": 1.3763257671267366,
+					"averagePrice": 80.73707196673529,
+					"saturation": 1.3805403265382223,
 					"salesWages": 138
 				}
 			]
@@ -247,8 +247,8 @@
 					"modeledUnitsSoldAnHour": 20,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 53.74113361636893,
-					"saturation": 1.2091482275191443,
+					"averagePrice": 53.835306812533595,
+					"saturation": 1.224762900711863,
 					"salesWages": 310.5
 				}
 			]
@@ -294,7 +294,8 @@
 			"isResearch": false,
 			"transportation": 0.1,
 			"name": "Grain",
-			"producedAnHour": 808.7537669749333,
+			"producedAnHour": 921.9792943514241,
+			"speedModifier": 14,
 			"wages": 103.5,
 			"inputs": {
 				"2": {
@@ -333,8 +334,8 @@
 					"modeledUnitsSoldAnHour": 80,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 7.160329260108261,
-					"saturation": 1.4737882735940095,
+					"averagePrice": 7.132282952859379,
+					"saturation": 1.4793789180081378,
 					"salesWages": 138
 				}
 			]
@@ -403,8 +404,8 @@
 					"modeledUnitsSoldAnHour": 20,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 87.94164690635195,
-					"saturation": 1.2831526339629706,
+					"averagePrice": 87.84357763330922,
+					"saturation": 1.272290033987039,
 					"salesWages": 310.5
 				}
 			]
@@ -515,8 +516,8 @@
 					"modeledUnitsSoldAnHour": 40,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 51.17192236187255,
-					"saturation": 1.2492831636077852,
+					"averagePrice": 48.61928112133969,
+					"saturation": 1.1155742127551962,
 					"salesWages": 207
 				}
 			]
@@ -577,7 +578,7 @@
 					"modeledUnitsSoldAnHour": 1,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"saturation": 1.2490633495140981,
+					"saturation": 1.2427513435022244,
 					"salesWages": 586.5
 				}
 			]
@@ -620,8 +621,8 @@
 					"modeledUnitsSoldAnHour": 1.2,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 1633.074436189004,
-					"saturation": 0.7675729122105784,
+					"averagePrice": 1638.3336631679722,
+					"saturation": 0.7720479948183783,
 					"salesWages": 172.5
 				}
 			]
@@ -726,8 +727,8 @@
 					"modeledUnitsSoldAnHour": 0.5,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 6156.1403671991975,
-					"saturation": 0.5882223366271409,
+					"averagePrice": 6175.590491890928,
+					"saturation": 0.5905552269860771,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -792,8 +793,8 @@
 					"modeledUnitsSoldAnHour": 0.5,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 8475.16467259848,
-					"saturation": 0.6775987661131426,
+					"averagePrice": 8479.21000508949,
+					"saturation": 0.6778264233388712,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -837,7 +838,7 @@
 					"modeledUnitsSoldAnHour": 1,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"saturation": 1.2148134961875698,
+					"saturation": 1.2073186688613713,
 					"salesWages": 586.5
 				}
 			]
@@ -872,8 +873,8 @@
 					"modeledUnitsSoldAnHour": 3,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 1052.7373727227546,
-					"saturation": 0.9557184680159786,
+					"averagePrice": 1065.5510073804617,
+					"saturation": 0.9414947607958255,
 					"salesWages": 310.5
 				}
 			]
@@ -1026,8 +1027,8 @@
 					"modeledUnitsSoldAnHour": 2,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 823.979310900961,
-					"saturation": 0.6921675330642011,
+					"averagePrice": 823.9695003978703,
+					"saturation": 0.7052791811979225,
 					"salesWages": 172.5
 				}
 			]
@@ -1054,8 +1055,8 @@
 					"modeledUnitsSoldAnHour": 2,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 2079.848314703038,
-					"saturation": 1.0897782166014174,
+					"averagePrice": 2077.6540564403845,
+					"saturation": 1.0872087204660108,
 					"salesWages": 310.5
 				}
 			]
@@ -1104,8 +1105,8 @@
 					"modeledUnitsSoldAnHour": 15,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 60.59575291317336,
-					"saturation": 1.3746736436089264,
+					"averagePrice": 60.47648805728576,
+					"saturation": 1.374261935333875,
 					"salesWages": 138
 				}
 			]
@@ -1136,8 +1137,8 @@
 					"modeledUnitsSoldAnHour": 90,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 6.2911926161395595,
-					"saturation": 1.4466869082020162,
+					"averagePrice": 6.30987875784094,
+					"saturation": 1.4502603463203603,
 					"salesWages": 138
 				}
 			]
@@ -1213,8 +1214,8 @@
 					"modeledUnitsSoldAnHour": 103,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 50.42253700465803,
-					"saturation": 0.891754880611914,
+					"averagePrice": 49.874437364527964,
+					"saturation": 0.8925745003648781,
 					"salesWages": 345
 				}
 			]
@@ -1259,8 +1260,8 @@
 					"modeledUnitsSoldAnHour": 120,
 					"retailModelingQualityWeight": 0.3,
 					"retailAdjustment": 1,
-					"averagePrice": 14.086959995239924,
-					"saturation": 0.9886001159990241,
+					"averagePrice": 14.10446572420118,
+					"saturation": 0.9807904733007987,
 					"salesWages": 172.5
 				}
 			]
