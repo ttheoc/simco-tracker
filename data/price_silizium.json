@@ -3,56 +3,56 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-02T01:08:50.176897Z",
-			"price": 8.8
+			"datetime": "2026-12-03T06:09:48.316431Z",
+			"price": 9.3
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-02T00:01:46.069255Z",
-			"price": 8.7
+			"datetime": "2026-12-03T06:04:37.234097Z",
+			"price": 9
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-02T01:04:41.146442Z",
-			"price": 8.9
+			"datetime": "2026-12-03T06:06:01.612202Z",
+			"price": 9.3
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-02T01:04:33.499156Z",
-			"price": 8.9
-		},
-		{
-			"resourceId": 16,
-			"quality": 4,
-			"datetime": "2026-12-02T01:07:38.479095Z",
-			"price": 9
-		},
-		{
-			"resourceId": 16,
-			"quality": 5,
-			"datetime": "2026-12-01T23:43:21.192328Z",
+			"datetime": "2026-12-03T06:04:37.234097Z",
 			"price": 9.1
 		},
 		{
 			"resourceId": 16,
+			"quality": 4,
+			"datetime": "2026-12-03T04:36:34.779285Z",
+			"price": 9.8
+		},
+		{
+			"resourceId": 16,
+			"quality": 5,
+			"datetime": "2026-12-03T06:09:48.316431Z",
+			"price": 9.4
+		},
+		{
+			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-02T01:05:51.097018Z",
-			"price": 9
+			"datetime": "2026-12-03T02:30:34.918708Z",
+			"price": 9.9
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-01T14:00:31.949453Z",
-			"price": 8.8
+			"datetime": "2026-12-02T21:02:21.255186Z",
+			"price": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-01T20:39:57.720347Z",
-			"price": 9
+			"datetime": "2026-12-02T15:35:32.434233Z",
+			"price": 9.5
 		},
 		{
 			"resourceId": 16,
@@ -63,14 +63,14 @@
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-01T18:09:04.274636Z",
-			"price": 9
+			"datetime": "2026-12-03T05:53:12.564846Z",
+			"price": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-01T23:50:29.748721Z",
-			"price": 9.2
+			"datetime": "2026-12-03T04:44:51.901458Z",
+			"price": 9.9
 		}
 	]
 }
