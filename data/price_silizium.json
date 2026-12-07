@@ -3,68 +3,62 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-04T08:50:02.751651Z",
+			"datetime": "2026-12-07T18:24:12.017471Z",
 			"price": 9.1
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-04T08:44:10.79053Z",
-			"price": 9.1
+			"datetime": "2026-12-07T18:17:10.405098Z",
+			"price": 9.4
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-04T08:44:10.79053Z",
-			"price": 9.2
-		},
-		{
-			"resourceId": 16,
-			"quality": 3,
-			"datetime": "2026-12-04T08:45:25.940771Z",
-			"price": 9.3
-		},
-		{
-			"resourceId": 16,
-			"quality": 4,
-			"datetime": "2026-12-04T08:32:55.638894Z",
+			"datetime": "2026-12-07T18:24:00.909758Z",
 			"price": 9.5
 		},
 		{
 			"resourceId": 16,
+			"quality": 3,
+			"datetime": "2026-12-07T18:24:00.909758Z",
+			"price": 9.4
+		},
+		{
+			"resourceId": 16,
+			"quality": 4,
+			"datetime": "2026-12-07T18:24:24.462056Z",
+			"price": 9.6
+		},
+		{
+			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-04T08:45:14.015496Z",
-			"price": 9.7
+			"datetime": "2026-12-07T18:24:00.909758Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-04T08:36:46.364492Z",
+			"datetime": "2026-12-07T15:00:08.274467Z",
 			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-04T03:01:15.762252Z",
-			"price": 9.6
-		},
-		{
-			"resourceId": 16,
-			"quality": 9,
-			"datetime": "2026-12-04T07:49:18.102409Z",
-			"price": 9.8
+			"datetime": "2026-12-06T22:20:59.00287Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-04T01:40:29.068332Z",
-			"price": 9
+			"datetime": "2026-12-07T16:03:23.696125Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-04T07:49:18.102409Z",
-			"price": 9.9
+			"datetime": "2026-12-07T17:30:49.976566Z",
+			"price": 9.7
 		}
 	]
 }
