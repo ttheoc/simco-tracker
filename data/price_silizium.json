@@ -3,74 +3,74 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-09T19:46:42.379513Z",
-			"price": 9.2
+			"datetime": "2026-12-10T21:44:00.632187Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-09T19:48:52.579145Z",
-			"price": 9.2
+			"datetime": "2026-12-10T21:47:14.85317Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-09T19:28:02.543808Z",
+			"datetime": "2026-12-10T21:33:40.100405Z",
 			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-09T19:49:19.712348Z",
-			"price": 9.3
+			"datetime": "2026-12-10T21:46:53.086409Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-09T19:40:08.547014Z",
-			"price": 9.5
+			"datetime": "2026-12-10T21:46:41.941437Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-09T19:47:45.901375Z",
-			"price": 9.6
+			"datetime": "2026-12-10T21:13:57.976164Z",
+			"price": 9.5
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-09T19:36:13.403422Z",
+			"datetime": "2026-12-10T20:03:39.536042Z",
 			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-09T19:46:13.3736Z",
-			"price": 9.5
+			"datetime": "2026-12-10T14:16:11.367056Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 8,
-			"datetime": "2026-12-08T11:58:58.566988Z",
-			"price": 9.5
+			"datetime": "2026-12-10T15:02:05.889373Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-08T00:48:06.678243Z",
+			"datetime": "2026-12-10T17:20:57.26902Z",
 			"price": 9.5
 		},
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-07T22:45:05.341562Z",
+			"datetime": "2026-12-10T21:10:08.817802Z",
 			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-09T19:37:10.374099Z",
-			"price": 9.7
+			"datetime": "2026-12-10T21:51:23.922838Z",
+			"price": 9.8
 		}
 	]
 }
