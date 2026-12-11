@@ -3,67 +3,67 @@
 		{
 			"resourceId": 17,
 			"quality": 0,
-			"datetime": "2026-12-10T21:48:07.076345Z",
-			"price": 17
+			"datetime": "2026-12-11T22:44:51.138699Z",
+			"price": 16.6
 		},
 		{
 			"resourceId": 17,
 			"quality": 1,
-			"datetime": "2026-12-10T21:52:07.983489Z",
-			"price": 17.1
-		},
-		{
-			"resourceId": 17,
-			"quality": 2,
-			"datetime": "2026-12-10T21:51:14.960155Z",
-			"price": 17.2
-		},
-		{
-			"resourceId": 17,
-			"quality": 3,
-			"datetime": "2026-12-10T21:46:53.374781Z",
-			"price": 17.2
-		},
-		{
-			"resourceId": 17,
-			"quality": 4,
-			"datetime": "2026-12-10T21:40:33.359733Z",
-			"price": 17.2
-		},
-		{
-			"resourceId": 17,
-			"quality": 5,
-			"datetime": "2026-12-10T21:26:54.086007Z",
-			"price": 17.2
-		},
-		{
-			"resourceId": 17,
-			"quality": 6,
-			"datetime": "2026-12-10T21:51:24.146709Z",
+			"datetime": "2026-12-11T22:38:55.358272Z",
 			"price": 17.3
 		},
 		{
 			"resourceId": 17,
-			"quality": 7,
-			"datetime": "2026-12-10T13:56:20.874126Z",
+			"quality": 2,
+			"datetime": "2026-12-11T22:44:50.805061Z",
+			"price": 17.4
+		},
+		{
+			"resourceId": 17,
+			"quality": 3,
+			"datetime": "2026-12-11T22:42:58.890629Z",
+			"price": 17.4
+		},
+		{
+			"resourceId": 17,
+			"quality": 4,
+			"datetime": "2026-12-11T22:43:17.363743Z",
+			"price": 17.5
+		},
+		{
+			"resourceId": 17,
+			"quality": 5,
+			"datetime": "2026-12-11T21:31:34.554139Z",
 			"price": 17.7
 		},
 		{
 			"resourceId": 17,
+			"quality": 6,
+			"datetime": "2026-12-11T22:22:28.131008Z",
+			"price": 17.7
+		},
+		{
+			"resourceId": 17,
+			"quality": 7,
+			"datetime": "2026-12-11T21:32:06.737426Z",
+			"price": 17.8
+		},
+		{
+			"resourceId": 17,
 			"quality": 8,
-			"datetime": "2026-12-10T16:06:16.089491Z",
+			"datetime": "2026-12-11T17:48:01.200476Z",
 			"price": 17.9
 		},
 		{
 			"resourceId": 17,
 			"quality": 9,
-			"datetime": "2026-12-10T17:29:03.71062Z",
+			"datetime": "2026-12-11T20:46:05.153273Z",
 			"price": 17.9
 		},
 		{
 			"resourceId": 17,
 			"quality": 10,
-			"datetime": "2026-12-10T19:57:24.158434Z",
+			"datetime": "2026-12-11T07:11:08.761952Z",
 			"price": 18.3
 		}
 	]
