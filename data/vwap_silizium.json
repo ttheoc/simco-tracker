@@ -3,56 +3,56 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.257529
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 9.747204
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.496929
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 9.837829
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.586574
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 9.897403
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.6653385
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.061845
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.847113
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.083129
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.930636
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.381595
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.853373
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 9.926262
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.723604
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.050649
 		},
 		{
 			"resourceId": 16,
 			"quality": 8,
-			"datetime": "2026-12-10T00:00:00Z",
-			"vwap": 9.6
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10
 		},
 		{
 			"resourceId": 16,
@@ -63,20 +63,20 @@
 		{
 			"resourceId": 16,
 			"quality": 10,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.7
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-10T00:00:00Z",
-			"vwap": 9.7
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.6180315
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.885882
+			"datetime": "2026-12-12T00:00:00Z",
+			"vwap": 10.356747
 		}
 	]
 }
