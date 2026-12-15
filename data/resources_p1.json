@@ -10,7 +10,7 @@
 	"resources": [
 		{
 			"id": 100,
-			"isResearch": false,
+			"isResearch": true,
 			"transportation": 0,
 			"name": "Aerospace research",
 			"producedAnHour": 0.34600436893717856,
@@ -65,9 +65,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 15,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 51.89928170480878,
-					"saturation": 1.4893718673576133
+					"averagePrice": 52.59211470735818,
+					"saturation": 1.4777607397365349,
+					"salesWages": 138
 				}
 			]
 		},
@@ -100,9 +102,11 @@
 					"modeledStoreWages": 265.65,
 					"modeledUnitsSoldAnHour": 18,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 105.02566386755012,
-					"saturation": 0.6951327253634266
+					"averagePrice": 105.29891033215178,
+					"saturation": 0.6201624230895353,
+					"salesWages": 241.49999999999997
 				}
 			]
 		},
@@ -135,9 +139,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 10,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 347.51936070973017,
-					"saturation": 1.2376605969243288
+					"averagePrice": 345.9585097478662,
+					"saturation": 1.2269738876772351,
+					"salesWages": 138
 				}
 			]
 		},
@@ -167,9 +173,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 110,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 6.0405158773057,
-					"saturation": 1.3140536614287615
+					"averagePrice": 6.142047581624692,
+					"saturation": 1.3119450687931278,
+					"salesWages": 138
 				}
 			]
 		},
@@ -197,7 +205,7 @@
 		},
 		{
 			"id": 58,
-			"isResearch": false,
+			"isResearch": true,
 			"transportation": 0,
 			"name": "Automotive research",
 			"producedAnHour": 4.19080101478387,
@@ -229,8 +237,10 @@
 					"modeledStoreWages": 645.15,
 					"modeledUnitsSoldAnHour": 1,
 					"retailModelingQualityWeight": 0.3,
-					"retailAdjustment": 1,
-					"saturation": 1.1192003986891401
+					"profitPerBuildingLevel": 370,
+					"retailAdjustment": 2.28,
+					"saturation": 1.0993571978188998,
+					"salesWages": 586.5
 				}
 			]
 		},
@@ -327,6 +337,7 @@
 					"modeledStoreWages": 645.15,
 					"modeledUnitsSoldAnHour": 0,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
 					"saturation": 0.1
 				}
@@ -334,7 +345,7 @@
 		},
 		{
 			"id": 33,
-			"isResearch": false,
+			"isResearch": true,
 			"transportation": 0,
 			"name": "Breeding research",
 			"producedAnHour": 3.8504170831653437,
@@ -362,9 +373,11 @@
 					"modeledStoreWages": 189.75,
 					"modeledUnitsSoldAnHour": 80,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 7.797135350712568,
-					"saturation": 0.9518696233001186
+					"averagePrice": 7.78243805846055,
+					"saturation": 0.9569688791080059,
+					"salesWages": 172.5
 				}
 			]
 		},
@@ -411,6 +424,7 @@
 					"modeledStoreWages": 645.15,
 					"modeledUnitsSoldAnHour": 0,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
 					"saturation": 0.1
 				}
@@ -492,9 +506,11 @@
 					"modeledStoreWages": 189.75,
 					"modeledUnitsSoldAnHour": 60,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 14.252390341214857,
-					"saturation": 0.8107984778978105
+					"averagePrice": 14.252902967457008,
+					"saturation": 0.8069055925692351,
+					"salesWages": 172.5
 				}
 			]
 		},
@@ -519,9 +535,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 30,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 149.22826200672802,
-					"saturation": 1.1887513987329883
+					"averagePrice": 147.8440411717522,
+					"saturation": 1.1928691798133255,
+					"salesWages": 138
 				}
 			]
 		},
@@ -545,7 +563,7 @@
 		},
 		{
 			"id": 34,
-			"isResearch": false,
+			"isResearch": true,
 			"transportation": 0,
 			"name": "Chemistry research",
 			"producedAnHour": 4.706065323868754,
@@ -582,9 +600,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 15,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 303.51551488078354,
-					"saturation": 1.0951566495344383
+					"averagePrice": 307.9676378581018,
+					"saturation": 1.0669803733693477,
+					"salesWages": 138
 				}
 			]
 		},
@@ -617,9 +637,11 @@
 					"modeledStoreWages": 265.65,
 					"modeledUnitsSoldAnHour": 22,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 99.23515000195061,
-					"saturation": 0.7256747633343248
+					"averagePrice": 111.81397006414825,
+					"saturation": 0.5777727162171121,
+					"salesWages": 241.49999999999997
 				}
 			]
 		},
@@ -692,6 +714,7 @@
 					"modeledStoreWages": 645.15,
 					"modeledUnitsSoldAnHour": 0,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
 					"saturation": 0.1
 				}
@@ -738,7 +761,8 @@
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Coffee powder",
-			"producedAnHour": 22.95953906342153,
+			"producedAnHour": 17.678845078834577,
+			"speedModifier": -23,
 			"wages": 379.50000000000006,
 			"inputs": {
 				"118": {
@@ -754,9 +778,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 100,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 38.124639985116616,
-					"saturation": 1.5362637170608295
+					"averagePrice": 38.142760391328395,
+					"saturation": 1.527146488317409,
+					"salesWages": 138
 				}
 			]
 		},
@@ -868,7 +894,22 @@
 					"name": "Chocolate",
 					"quantity": 0.1
 				}
-			}
+			},
+			"retailInfo": [
+				{
+					"quality": 0,
+					"buildingLevelsNeededPerUnitPerHour": 0.1955294911242329,
+					"modeledProductionCostPerUnit": 69.77942123482245,
+					"modeledStoreWages": 265.65,
+					"modeledUnitsSoldAnHour": 70,
+					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
+					"retailAdjustment": 1,
+					"averagePrice": 146.22669193890067,
+					"saturation": 0.7569740547221728,
+					"salesWages": 241.49999999999997
+				}
+			]
 		},
 		{
 			"id": 10,
@@ -913,9 +954,11 @@
 					"modeledStoreWages": 379.5,
 					"modeledUnitsSoldAnHour": 105,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 50.92118780331177,
-					"saturation": 0.8588537955405737
+					"averagePrice": 50.83424135223901,
+					"saturation": 0.853737775642102,
+					"salesWages": 345
 				}
 			]
 		},
@@ -942,8 +985,7 @@
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Dough",
-			"producedAnHour": 14.708342614963412,
-			"speedModifier": 23,
+			"producedAnHour": 11.958002125986514,
 			"wages": 448.5,
 			"inputs": {
 				"133": {
@@ -985,9 +1027,11 @@
 					"modeledStoreWages": 341.55,
 					"modeledUnitsSoldAnHour": 45,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 40.862403400222995,
-					"saturation": 1.1561539882091998
+					"averagePrice": 41.076739362652724,
+					"saturation": 1.1532191867650379,
+					"salesWages": 310.5
 				}
 			]
 		},
@@ -1021,12 +1065,14 @@
 					"quality": 0,
 					"buildingLevelsNeededPerUnitPerHour": 0.3506680661576384,
 					"modeledProductionCostPerUnit": 115.70671384590469,
-					"modeledStoreWages": 151.8,
+					"modeledStoreWages": 265.65,
 					"modeledUnitsSoldAnHour": 30,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 256.1367452323738,
-					"saturation": 1.027549006260587
+					"averagePrice": 250.78269590799678,
+					"saturation": 1.0010506580959053,
+					"salesWages": 241.49999999999997
 				}
 			]
 		},
@@ -1063,9 +1109,11 @@
 					"modeledStoreWages": 417.45000000000005,
 					"modeledUnitsSoldAnHour": 2,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2793.067286156221,
-					"saturation": 0.6585192402621157
+					"averagePrice": 2794.9580924670263,
+					"saturation": 0.6552490128614168,
+					"salesWages": 379.50000000000006
 				}
 			]
 		},
@@ -1106,9 +1154,11 @@
 					"modeledStoreWages": 417.45000000000005,
 					"modeledUnitsSoldAnHour": 2,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 4103.508056872038,
-					"saturation": 0.6802392457780214
+					"averagePrice": 4106.656649850113,
+					"saturation": 0.6719460142310759,
+					"salesWages": 379.50000000000006
 				}
 			]
 		},
@@ -1137,9 +1187,11 @@
 					"modeledStoreWages": 151.8,
 					"modeledUnitsSoldAnHour": 340,
 					"retailModelingQualityWeight": 0.3,
+					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2.3095320655038987,
-					"saturation": 1.4920982967591327
+					"averagePrice": 2.326884839436291,
+					"saturation": 1.495136163800133,
+					"salesWages": 138
 				}
 			]
 		},
@@ -1181,7 +1233,7 @@
 		},
 		{
 			"id": 32,
-			"isResearch": false,
+			"isResearch": true,
 			"transportation": 0,
 			"name": "Electronics research",
 			"producedAnHour": 2.4027898050985885,

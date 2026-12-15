@@ -1,219 +1,219 @@
 {
 	"buildings": [
 		{
-			"id": "y",
+			"id": "52",
 			"name": "Academy"
 		},
 		{
-			"id": "8",
+			"id": "28",
 			"name": "Aerospace electronics"
 		},
 		{
-			"id": "7",
+			"id": "27",
 			"name": "Aerospace factory"
 		},
 		{
-			"id": "a",
+			"id": "1",
 			"name": "Automotive R\u0026D"
 		},
 		{
-			"id": "j",
+			"id": "10",
 			"name": "Bakery"
 		},
 		{
-			"id": "n",
+			"id": "14",
 			"name": "Bank"
 		},
 		{
-			"id": "z",
+			"id": "53",
 			"name": "Beach market"
 		},
 		{
-			"id": "6",
+			"id": "26",
 			"name": "Beverage factory"
 		},
 		{
-			"id": "b",
+			"id": "2",
 			"name": "Breeding laboratory"
 		},
 		{
-			"id": "2",
+			"id": "22",
 			"name": "Car dealership"
 		},
 		{
-			"id": "1",
+			"id": "21",
 			"name": "Car factory"
 		},
 		{
-			"id": "m",
+			"id": "13",
 			"name": "Catering"
 		},
 		{
-			"id": "c",
+			"id": "3",
 			"name": "Chemistry laboratory"
 		},
 		{
-			"id": "o",
+			"id": "15",
 			"name": "Concrete plant"
 		},
 		{
-			"id": "x",
+			"id": "20",
 			"name": "Construction factory"
 		},
 		{
-			"id": "L",
+			"id": "39",
 			"name": "Electronics factory"
 		},
 		{
-			"id": "C",
+			"id": "33",
 			"name": "Electronics store"
 		},
 		{
-			"id": "Y",
+			"id": "48",
 			"name": "Factory"
 		},
 		{
-			"id": "P",
+			"id": "43",
 			"name": "Farm"
 		},
 		{
-			"id": "f",
+			"id": "6",
 			"name": "Fashion \u0026 Design"
 		},
 		{
-			"id": "T",
+			"id": "41",
 			"name": "Fashion factory"
 		},
 		{
-			"id": "H",
+			"id": "38",
 			"name": "Fashion store"
 		},
 		{
-			"id": "k",
+			"id": "11",
 			"name": "Food processing plant"
 		},
 		{
-			"id": "v",
+			"id": "51",
 			"name": "Forest nursery"
 		},
 		{
-			"id": "A",
+			"id": "31",
 			"name": "Gas station"
 		},
 		{
-			"id": "g",
+			"id": "7",
 			"name": "General contractor"
 		},
 		{
-			"id": "G",
+			"id": "37",
 			"name": "Grocery store"
 		},
 		{
-			"id": "t",
+			"id": "49",
 			"name": "Halloween market"
 		},
 		{
-			"id": "0",
+			"id": "30",
 			"name": "Hangar"
 		},
 		{
-			"id": "d",
+			"id": "4",
 			"name": "Hardware store"
 		},
 		{
-			"id": "q",
+			"id": "17",
 			"name": "Kitchen"
 		},
 		{
-			"id": "5",
+			"id": "25",
 			"name": "Lake"
 		},
 		{
-			"id": "l",
+			"id": "12",
 			"name": "Launch pad"
 		},
 		{
-			"id": "i",
+			"id": "9",
 			"name": "Mill"
 		},
 		{
-			"id": "M",
+			"id": "40",
 			"name": "Mine"
 		},
 		{
-			"id": "O",
+			"id": "42",
 			"name": "Oil rig"
 		},
 		{
-			"id": "4",
+			"id": "24",
 			"name": "Park"
 		},
 		{
-			"id": "h",
+			"id": "8",
 			"name": "Physics laboratory"
 		},
 		{
-			"id": "p",
+			"id": "16",
 			"name": "Plant research center"
 		},
 		{
-			"id": "E",
+			"id": "35",
 			"name": "Power plant"
 		},
 		{
-			"id": "D",
+			"id": "34",
 			"name": "Propulsion factory"
 		},
 		{
-			"id": "Q",
+			"id": "44",
 			"name": "Quarry"
 		},
 		{
-			"id": "F",
+			"id": "36",
 			"name": "Ranch"
 		},
 		{
-			"id": "R",
+			"id": "45",
 			"name": "Refinery"
 		},
 		{
-			"id": "r",
+			"id": "18",
 			"name": "Restaurant"
 		},
 		{
-			"id": "B",
+			"id": "32",
 			"name": "Sales offices"
 		},
 		{
-			"id": "S",
+			"id": "46",
 			"name": "Shipping depot"
 		},
 		{
-			"id": "e",
+			"id": "5",
 			"name": "Slaughterhouse"
 		},
 		{
-			"id": "s",
+			"id": "19",
 			"name": "Software R\u0026D"
 		},
 		{
-			"id": "I",
+			"id": "54",
 			"name": "Spring market"
 		},
 		{
-			"id": "3",
+			"id": "23",
 			"name": "Temple"
 		},
 		{
-			"id": "9",
+			"id": "29",
 			"name": "Vertical integration facility"
 		},
 		{
-			"id": "W",
+			"id": "47",
 			"name": "Water reservoir"
 		},
 		{
-			"id": "u",
+			"id": "50",
 			"name": "Xmas market"
 		}
 	],

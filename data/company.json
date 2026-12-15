@@ -10,21 +10,21 @@
 		"dateJoined": "2020-12-10T21:30:27.78274Z",
 		"dateReset": "0001-01-01T00:00:00Z",
 		"country": "DE",
-		"rank": 407,
-		"evaRank": 24113,
+		"rank": 404,
+		"evaRank": 24083,
 		"rating": "AAA",
-		"value": 1081626943,
+		"value": 1087407489,
 		"buildingValue": 17964150,
 		"totalBuildings": 19,
 		"workers": 21300,
 		"administrationOverhead": 2.2470588235294118,
 		"patentsValue": 303613200,
 		"buildings": {
-			"3": 1,
-			"L": 16,
-			"u": 1,
-			"y": 1
+			"23": 1,
+			"39": 16,
+			"50": 1,
+			"52": 1
 		},
-		"updatedAt": "2026-12-13T00:00:00Z"
+		"updatedAt": "2026-12-14T00:00:00Z"
 	}
 }

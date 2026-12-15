@@ -3,80 +3,80 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 9.747204
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.417819
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 9.837829
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.574611
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 9.897403
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.596148
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.061845
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.688657
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.083129
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.831612
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.381595
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.8727865
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 9.926262
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.886687
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.050649
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.76057
 		},
 		{
 			"resourceId": 16,
 			"quality": 8,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-11T00:00:00Z",
-			"vwap": 9.8
+			"datetime": "2026-12-13T00:00:00Z",
+			"vwap": 9.9
 		},
 		{
 			"resourceId": 16,
 			"quality": 10,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 9.8
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 10.1
 		},
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.6180315
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 10.1
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-12T00:00:00Z",
-			"vwap": 10.356747
+			"datetime": "2026-12-14T00:00:00Z",
+			"vwap": 10.140441
 		}
 	]
 }
