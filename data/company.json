@@ -8,12 +8,11 @@
 		"tier": 7,
 		"year": 2020,
 		"dateJoined": "2020-12-10T21:30:27.78274Z",
-		"dateReset": "0001-01-01T00:00:00Z",
 		"country": "DE",
 		"rank": 404,
-		"evaRank": 24083,
+		"evaRank": 24256,
 		"rating": "AAA",
-		"value": 1087407489,
+		"value": 1085287595,
 		"buildingValue": 17964150,
 		"totalBuildings": 19,
 		"workers": 21300,
@@ -25,6 +24,6 @@
 			"50": 1,
 			"52": 1
 		},
-		"updatedAt": "2026-12-14T00:00:00Z"
+		"updatedAt": "2026-12-15T00:00:00Z"
 	}
 }

@@ -10,6 +10,7 @@
 	"resources": [
 		{
 			"id": 144,
+			"producedAt": "48",
 			"isResearch": false,
 			"transportation": 0.5,
 			"name": "Xmas ornament",
@@ -39,8 +40,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 24.915830370312484,
-					"saturation": 0.760579875547193,
+					"averagePrice": 24.890420762434314,
+					"saturation": 0.768762454267364,
 					"salesWages": 241.49999999999997
 				}
 			]
