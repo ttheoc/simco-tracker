@@ -3,50 +3,50 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.291273
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.332568
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.544508
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.46965
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.579239
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.495213
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.708807
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.596909
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.828109
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.771141
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.830576
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.849949
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.86018
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.897764
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.8688545
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
@@ -69,14 +69,14 @@
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.9
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 10
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-15T00:00:00Z",
-			"vwap": 9.950369
+			"datetime": "2026-12-16T00:00:00Z",
+			"vwap": 10.005251
 		}
 	]
 }
