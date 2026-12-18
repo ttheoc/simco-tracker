@@ -49,6 +49,7 @@
 		{
 			"id": 125,
 			"producedAt": "26",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Apple cider",
@@ -70,8 +71,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 53.10745435124578,
-					"saturation": 1.4583049648135442,
+					"averagePrice": 53.297097895041674,
+					"saturation": 1.4394273648232827,
 					"salesWages": 138
 				}
 			]
@@ -79,6 +80,7 @@
 		{
 			"id": 154,
 			"producedAt": "11",
+			"soldAt": "53",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Apple icecream",
@@ -108,16 +110,18 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 115.80859606575046,
-					"saturation": 0.4781936879310638,
+					"averagePrice": 117.68537472714044,
+					"saturation": 0.41921238339291095,
 					"salesWages": 241.49999999999997,
-					"sellingSpeedMultiplier": 0.3458280528217345
+					"sellingSpeedMultiplier": 0.5003312168481115,
+					"sellingSpeedMultiplierUntil": "2026-12-18T18:00:00Z"
 				}
 			]
 		},
 		{
 			"id": 123,
 			"producedAt": "10",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 2,
 			"name": "Apple pie",
@@ -147,8 +151,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 345.68418203625015,
-					"saturation": 1.2365543560009031,
+					"averagePrice": 346.12824817548193,
+					"saturation": 1.2326996892299598,
 					"salesWages": 138
 				}
 			]
@@ -156,6 +160,7 @@
 		{
 			"id": 3,
 			"producedAt": "43",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Apples",
@@ -182,8 +187,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 6.214987588950725,
-					"saturation": 1.3123348861272668,
+					"averagePrice": 6.209702618576572,
+					"saturation": 1.3095214216039002,
 					"salesWages": 138
 				}
 			]
@@ -224,6 +229,7 @@
 		{
 			"id": 94,
 			"producedAt": "29",
+			"soldAt": "32",
 			"isResearch": false,
 			"transportation": 2000,
 			"name": "BFR",
@@ -249,7 +255,7 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 2.28,
-					"saturation": 1.0848414966601683,
+					"saturation": 1.0794583768895267,
 					"salesWages": 586.5
 				}
 			]
@@ -371,6 +377,7 @@
 		{
 			"id": 102,
 			"producedAt": "15",
+			"soldAt": "4",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Bricks",
@@ -392,8 +399,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 7.775763763871467,
-					"saturation": 0.9593215830554506,
+					"averagePrice": 7.793203289697968,
+					"saturation": 0.9599789034463679,
 					"salesWages": 172.5
 				}
 			]
@@ -509,6 +516,7 @@
 		{
 			"id": 103,
 			"producedAt": "15",
+			"soldAt": "4",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Cement",
@@ -531,8 +539,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 14.423294465530804,
-					"saturation": 0.7973975163595597,
+					"averagePrice": 14.384487939746867,
+					"saturation": 0.7946528030394304,
 					"salesWages": 172.5
 				}
 			]
@@ -540,6 +548,7 @@
 		{
 			"id": 122,
 			"producedAt": "11",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Cheese",
@@ -561,8 +570,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 146.8679416384904,
-					"saturation": 1.2130448060683383,
+					"averagePrice": 146.05303756681627,
+					"saturation": 1.2129400990887278,
 					"salesWages": 138
 				}
 			]
@@ -599,6 +608,7 @@
 		{
 			"id": 140,
 			"producedAt": "11",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Chocolate",
@@ -629,8 +639,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 313.9386712916126,
-					"saturation": 1.0219138749645997,
+					"averagePrice": 312.7390051209807,
+					"saturation": 0.995747707594626,
 					"salesWages": 138
 				}
 			]
@@ -638,6 +648,7 @@
 		{
 			"id": 153,
 			"producedAt": "11",
+			"soldAt": "53",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Chocolate icecream",
@@ -667,10 +678,11 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 107.20722549058318,
-					"saturation": 0.519674631961846,
+					"averagePrice": 109.66457976879472,
+					"saturation": 0.5458996627118576,
 					"salesWages": 241.49999999999997,
-					"sellingSpeedMultiplier": 0.3458280528217345
+					"sellingSpeedMultiplier": 0.5003312168481115,
+					"sellingSpeedMultiplierUntil": "2026-12-18T18:00:00Z"
 				}
 			]
 		},
@@ -793,6 +805,7 @@
 		{
 			"id": 119,
 			"producedAt": "9",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Coffee powder",
@@ -815,8 +828,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 38.76129357493116,
-					"saturation": 1.479655834806145,
+					"averagePrice": 38.826262367450695,
+					"saturation": 1.4643437933584318,
 					"salesWages": 138
 				}
 			]
@@ -916,6 +929,7 @@
 		{
 			"id": 155,
 			"producedAt": "11",
+			"soldAt": "54",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Cream egg",
@@ -945,8 +959,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 148.6411266664191,
-					"saturation": 0.7716286888069575,
+					"averagePrice": 150.14094436460687,
+					"saturation": 0.8800429969314727,
 					"salesWages": 241.49999999999997
 				}
 			]
@@ -969,6 +983,7 @@
 		{
 			"id": 12,
 			"producedAt": "45",
+			"soldAt": "31",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Diesel",
@@ -998,8 +1013,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 50.93646009992938,
-					"saturation": 0.8517651631314161,
+					"averagePrice": 50.87452763092629,
+					"saturation": 0.8460855683500349,
 					"salesWages": 345
 				}
 			]
@@ -1049,6 +1064,7 @@
 		{
 			"id": 62,
 			"producedAt": "41",
+			"soldAt": "38",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Dress",
@@ -1074,8 +1090,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 41.15807272437314,
-					"saturation": 1.1551850622182165,
+					"averagePrice": 41.14864202075885,
+					"saturation": 1.1519808477912699,
 					"salesWages": 310.5
 				}
 			]
@@ -1083,6 +1099,7 @@
 		{
 			"id": 151,
 			"producedAt": "11",
+			"soldAt": "54",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Easter Bunny",
@@ -1116,8 +1133,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 247.5551850805312,
-					"saturation": 0.8599701291635097,
+					"averagePrice": 254.0952169488389,
+					"saturation": 0.9127436247817382,
 					"salesWages": 241.49999999999997
 				}
 			]
@@ -1125,6 +1142,7 @@
 		{
 			"id": 55,
 			"producedAt": "21",
+			"soldAt": "22",
 			"isResearch": false,
 			"transportation": 5,
 			"name": "Economy car",
@@ -1158,8 +1176,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2800.5367761827997,
-					"saturation": 0.6570462387725974,
+					"averagePrice": 2806.604679590536,
+					"saturation": 0.6560922698915846,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -1167,6 +1185,7 @@
 		{
 			"id": 53,
 			"producedAt": "21",
+			"soldAt": "22",
 			"isResearch": false,
 			"transportation": 5,
 			"name": "Economy e-car",
@@ -1204,8 +1223,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 4106.42728285731,
-					"saturation": 0.6668784460951674,
+					"averagePrice": 4114.0395078096835,
+					"saturation": 0.6653426142492026,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -1213,6 +1232,7 @@
 		{
 			"id": 9,
 			"producedAt": "36",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 0.1,
 			"name": "Eggs",
@@ -1238,8 +1258,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2.332425056083104,
-					"saturation": 1.506124503546482,
+					"averagePrice": 2.3277560785257045,
+					"saturation": 1.5127595409083383,
 					"salesWages": 138
 				}
 			]

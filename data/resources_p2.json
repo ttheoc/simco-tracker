@@ -122,6 +122,7 @@
 		{
 			"id": 127,
 			"producedAt": "11",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Frozen pizza",
@@ -155,8 +156,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 522.2593939112428,
-					"saturation": 1.3049902039887173,
+					"averagePrice": 523.6900805186914,
+					"saturation": 1.3061719700034908,
 					"salesWages": 138
 				}
 			]
@@ -179,6 +180,7 @@
 		{
 			"id": 126,
 			"producedAt": "26",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Ginger beer",
@@ -208,8 +210,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 85.2941747905334,
-					"saturation": 1.400429206227273,
+					"averagePrice": 85.4492036266848,
+					"saturation": 1.4120432678984582,
 					"salesWages": 138
 				}
 			]
@@ -236,6 +238,7 @@
 		{
 			"id": 61,
 			"producedAt": "41",
+			"soldAt": "38",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Gloves",
@@ -261,8 +264,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 53.14649079862,
-					"saturation": 1.2279814294662288,
+					"averagePrice": 53.18411888993043,
+					"saturation": 1.2365873384432422,
 					"salesWages": 310.5
 				}
 			]
@@ -329,6 +332,7 @@
 		{
 			"id": 5,
 			"producedAt": "43",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Grapes",
@@ -354,8 +358,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 7.05983502444181,
-					"saturation": 1.5014467091326003,
+					"averagePrice": 7.037578325939689,
+					"saturation": 1.5011479515745287,
 					"salesWages": 138
 				}
 			]
@@ -407,6 +411,7 @@
 		{
 			"id": 64,
 			"producedAt": "41",
+			"soldAt": "38",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Handbags",
@@ -428,8 +433,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 85.95482437862395,
-					"saturation": 1.3183393626315496,
+					"averagePrice": 85.98479115254011,
+					"saturation": 1.31109529149687,
 					"salesWages": 310.5
 				}
 			]
@@ -521,6 +526,7 @@
 		{
 			"id": 147,
 			"producedAt": "39",
+			"soldAt": "49",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Jack o'lantern",
@@ -547,7 +553,7 @@
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
 					"averagePrice": 51,
-					"saturation": 0.7687382442749399,
+					"saturation": 0.7336114861899503,
 					"salesWages": 207
 				}
 			]
@@ -574,6 +580,7 @@
 		{
 			"id": 95,
 			"producedAt": "30",
+			"soldAt": "32",
 			"isResearch": false,
 			"transportation": 2000,
 			"name": "Jumbo jet",
@@ -611,7 +618,7 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 2.28,
-					"saturation": 1.1933841355314718,
+					"saturation": 1.188399228221757,
 					"salesWages": 586.5
 				}
 			]
@@ -619,6 +626,7 @@
 		{
 			"id": 26,
 			"producedAt": "39",
+			"soldAt": "33",
 			"isResearch": false,
 			"transportation": 2,
 			"name": "Laptops",
@@ -656,8 +664,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 1646.4447099852118,
-					"saturation": 0.7403450022889395,
+					"averagePrice": 1641.6488327723407,
+					"saturation": 0.7435707269406396,
 					"salesWages": 172.5
 				}
 			]
@@ -735,6 +743,7 @@
 		{
 			"id": 56,
 			"producedAt": "21",
+			"soldAt": "22",
 			"isResearch": false,
 			"transportation": 5,
 			"name": "Luxury car",
@@ -768,8 +777,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 6138.023769964226,
-					"saturation": 0.5935523429978048,
+					"averagePrice": 6146.33598058287,
+					"saturation": 0.590260398524033,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -800,6 +809,7 @@
 		{
 			"id": 54,
 			"producedAt": "21",
+			"soldAt": "22",
 			"isResearch": false,
 			"transportation": 5,
 			"name": "Luxury e-car",
@@ -838,8 +848,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 8527.842877358491,
-					"saturation": 0.6484389605427553,
+					"averagePrice": 8554.1936480952,
+					"saturation": 0.6356392644913714,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -847,6 +857,7 @@
 		{
 			"id": 96,
 			"producedAt": "30",
+			"soldAt": "32",
 			"isResearch": false,
 			"transportation": 1000,
 			"name": "Luxury jet",
@@ -884,7 +895,7 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 2.28,
-					"saturation": 1.1567981840297252,
+					"saturation": 1.1496874447645014,
 					"salesWages": 586.5
 				}
 			]
@@ -892,6 +903,7 @@
 		{
 			"id": 70,
 			"producedAt": "41",
+			"soldAt": "38",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Luxury watch",
@@ -921,8 +933,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 1094.9075518749419,
-					"saturation": 0.7915976680854855,
+					"averagePrice": 1097.4910213936384,
+					"saturation": 0.7920892067720267,
 					"salesWages": 310.5
 				}
 			]
@@ -1056,6 +1068,7 @@
 		{
 			"id": 27,
 			"producedAt": "39",
+			"soldAt": "33",
 			"isResearch": false,
 			"transportation": 2,
 			"name": "Monitors",
@@ -1085,8 +1098,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 822.5513503183188,
-					"saturation": 0.7134697125848212,
+					"averagePrice": 820.0745187018122,
+					"saturation": 0.7121875694513686,
 					"salesWages": 172.5
 				}
 			]
@@ -1094,6 +1107,7 @@
 		{
 			"id": 71,
 			"producedAt": "41",
+			"soldAt": "38",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Necklace",
@@ -1115,8 +1129,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2161.815293850692,
-					"saturation": 0.9480485048441545,
+					"averagePrice": 2140.969308660171,
+					"saturation": 0.9431010701766674,
 					"salesWages": 310.5
 				}
 			]
@@ -1143,6 +1157,7 @@
 		{
 			"id": 124,
 			"producedAt": "26",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Orange juice",
@@ -1168,8 +1183,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 58.54650338562322,
-					"saturation": 1.4003493366701694,
+					"averagePrice": 58.76927256854247,
+					"saturation": 1.403110963037207,
 					"salesWages": 138
 				}
 			]
@@ -1177,6 +1192,7 @@
 		{
 			"id": 4,
 			"producedAt": "43",
+			"soldAt": "37",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Oranges",
@@ -1202,8 +1218,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 6.108490901094476,
-					"saturation": 1.4973860637590817,
+					"averagePrice": 6.089603866832579,
+					"saturation": 1.4962801235951846,
 					"salesWages": 138
 				}
 			]
@@ -1253,6 +1269,7 @@
 		{
 			"id": 11,
 			"producedAt": "45",
+			"soldAt": "31",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Petrol",
@@ -1282,8 +1299,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 50.8279538349215,
-					"saturation": 0.8477783790863114,
+					"averagePrice": 50.03303966978271,
+					"saturation": 0.8468629509915246,
 					"salesWages": 345
 				}
 			]
@@ -1310,6 +1327,7 @@
 		{
 			"id": 108,
 			"producedAt": "20",
+			"soldAt": "4",
 			"isResearch": false,
 			"transportation": 1,
 			"name": "Planks",
@@ -1331,8 +1349,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 14.1849603253467,
-					"saturation": 0.9695343483539903,
+					"averagePrice": 14.273822513966397,
+					"saturation": 0.9759453930801274,
 					"salesWages": 172.5
 				}
 			]

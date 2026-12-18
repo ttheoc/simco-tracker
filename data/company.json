@@ -9,21 +9,115 @@
 		"year": 2020,
 		"dateJoined": "2020-12-10T21:30:27.78274Z",
 		"country": "DE",
-		"rank": 401,
-		"evaRank": 23996,
+		"rank": 404,
+		"evaRank": 23911,
 		"rating": "AAA",
-		"value": 1091406980,
+		"value": 1090161670,
 		"buildingValue": 17964150,
 		"totalBuildings": 19,
 		"workers": 21300,
 		"administrationOverhead": 2.2470588235294118,
 		"patentsValue": 303613200,
-		"buildings": {
-			"23": 1,
-			"39": 16,
-			"50": 1,
-			"52": 1
-		},
-		"updatedAt": "2026-12-17T00:00:00Z"
+		"buildings": [
+			{
+				"id": 9067438,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9067439,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9082172,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9082176,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9150609,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9666333,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9724504,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9724506,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 9806417,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 10515162,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 10515168,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 10515169,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 10595440,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 10595441,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 11920697,
+				"kind": 23,
+				"size": 3
+			},
+			{
+				"id": 20504784,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 25642464,
+				"kind": 39,
+				"size": 10
+			},
+			{
+				"id": 55599728,
+				"kind": 52,
+				"size": 5
+			},
+			{
+				"id": 59433490,
+				"kind": 50,
+				"size": 3
+			}
+		],
+		"productionModifier": 15,
+		"salesModifier": -3,
+		"recreationBonus": 3,
+		"updatedAt": "2026-12-18T00:00:00Z"
 	}
 }
