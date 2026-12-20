@@ -3,62 +3,62 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-19T11:22:12.423029Z",
-			"price": 9.3
+			"datetime": "2026-12-20T11:32:36.983397Z",
+			"price": 9
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-19T11:11:04.873165Z",
-			"price": 9.2
+			"datetime": "2026-12-20T11:29:26.990394Z",
+			"price": 9.3
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-19T11:24:53.0074Z",
-			"price": 9.2
+			"datetime": "2026-12-20T11:29:26.990394Z",
+			"price": 9.3
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-19T10:23:47.74716Z",
-			"price": 9.6
+			"datetime": "2026-12-20T11:29:36.489371Z",
+			"price": 9.4
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-19T11:17:20.16699Z",
+			"datetime": "2026-12-20T11:17:39.91013Z",
 			"price": 9.5
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-19T09:34:01.217622Z",
-			"price": 9.7
+			"datetime": "2026-12-20T11:31:42.693969Z",
+			"price": 9.5
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-19T10:10:31.740626Z",
-			"price": 9.9
+			"datetime": "2026-12-20T10:27:48.626226Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-19T01:36:55.738119Z",
+			"datetime": "2026-12-20T09:35:00.342893Z",
 			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 8,
-			"datetime": "2026-12-14T07:29:05.754828Z",
+			"datetime": "2026-12-19T19:08:28.480051Z",
 			"price": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-18T20:31:03.132135Z",
-			"price": 9.9
+			"datetime": "2026-12-19T17:12:52.188117Z",
+			"price": 9.8
 		},
 		{
 			"resourceId": 16,
@@ -69,14 +69,14 @@
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-16T07:23:53.58003Z",
-			"price": 10
+			"datetime": "2026-12-20T05:48:21.469277Z",
+			"price": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-19T10:10:31.740626Z",
-			"price": 10
+			"datetime": "2026-12-20T11:01:27.238533Z",
+			"price": 9.9
 		}
 	]
 }

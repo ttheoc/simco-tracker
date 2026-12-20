@@ -3,62 +3,62 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.291629
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.155016
 		},
 		{
 			"resourceId": 16,
 			"quality": 1,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.444945
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.277477
 		},
 		{
 			"resourceId": 16,
 			"quality": 2,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.532618
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.466795
 		},
 		{
 			"resourceId": 16,
 			"quality": 3,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.614379
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.510369
 		},
 		{
 			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.695915
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.647326
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.723227
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.681357
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.794056
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.789238
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.722295
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.751651
 		},
 		{
 			"resourceId": 16,
 			"quality": 8,
-			"datetime": "2026-12-14T00:00:00Z",
+			"datetime": "2026-12-19T00:00:00Z",
 			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.9
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
@@ -69,14 +69,14 @@
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-16T00:00:00Z",
-			"vwap": 10
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-18T00:00:00Z",
-			"vwap": 9.9
+			"datetime": "2026-12-19T00:00:00Z",
+			"vwap": 9.929934
 		}
 	]
 }
