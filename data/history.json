@@ -1,6 +1,29 @@
 {
 	"history": [
 		{
+			"date": "2026-12-21T00:00:00Z",
+			"rank": 399,
+			"rankDiff": 0,
+			"evaRank": 23163,
+			"evaRankDiff": 559,
+			"value": 1104526605,
+			"valueDiff": 6669451,
+			"valuePctChange": 0.006074971571392611,
+			"buildingsValue": 17964150,
+			"buildingsValueDiff": 0,
+			"buildingsValuePctChange": 0,
+			"patentsValue": 303613200,
+			"patentsValueDiff": 0,
+			"patentsValuePctChange": 0,
+			"workers": 21300,
+			"workersDiff": 0,
+			"workersPctChange": 0,
+			"bondsSold": 1000000,
+			"bondsSoldDiff": 0,
+			"bondsSoldPctChange": 0,
+			"fetched": true
+		},
+		{
 			"date": "2026-12-20T00:00:00Z",
 			"rank": 399,
 			"rankDiff": 3,
@@ -1126,29 +1149,6 @@
 			"bondsSoldDiff": -145000,
 			"bondsSoldPctChange": -0.024166666666666666,
 			"fetched": true
-		},
-		{
-			"date": "2026-11-01T00:00:00Z",
-			"rank": 390,
-			"rankDiff": 2,
-			"evaRank": 26293,
-			"evaRankDiff": 221,
-			"value": 1022915104,
-			"valueDiff": 1290319,
-			"valuePctChange": 0.001263006750565473,
-			"buildingsValue": 17964150,
-			"buildingsValueDiff": 0,
-			"buildingsValuePctChange": 0,
-			"patentsValue": 303613200,
-			"patentsValueDiff": 0,
-			"patentsValuePctChange": 0,
-			"workers": 21300,
-			"workersDiff": 0,
-			"workersPctChange": 0,
-			"bondsSold": 6000000,
-			"bondsSoldDiff": 0,
-			"bondsSoldPctChange": 0,
-			"fetched": true
 		}
 	],
 	"metadata": {
@@ -1156,7 +1156,7 @@
 		"pageSize": 50,
 		"firstPage": 1,
 		"lastPage": 39,
-		"totalRecords": 1939
+		"totalRecords": 1940
 	},
 	"period": "day"
 }
