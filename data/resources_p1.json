@@ -71,8 +71,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 55.50418772896723,
-					"saturation": 1.422540190819197,
+					"averagePrice": 55.490666777458294,
+					"saturation": 1.4262960152404502,
 					"salesWages": 138
 				}
 			]
@@ -110,11 +110,11 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 110.17553727333781,
-					"saturation": 0.6298607690350772,
+					"averagePrice": 108.5889626028082,
+					"saturation": 0.5778685801522149,
 					"salesWages": 241.49999999999997,
-					"sellingSpeedMultiplier": 1.0229758812790717,
-					"sellingSpeedMultiplierUntil": "2026-12-24T19:00:00Z"
+					"sellingSpeedMultiplier": 0.3038978777153945,
+					"sellingSpeedMultiplierUntil": "2026-12-25T20:00:00Z"
 				}
 			]
 		},
@@ -151,8 +151,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 345.4864088822271,
-					"saturation": 1.2416293901397688,
+					"averagePrice": 344.459599144366,
+					"saturation": 1.2441068058502867,
 					"salesWages": 138
 				}
 			]
@@ -186,8 +186,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 6.200325615920943,
-					"saturation": 1.351843583417025,
+					"averagePrice": 6.129817064098599,
+					"saturation": 1.3750234479081176,
 					"salesWages": 138
 				}
 			]
@@ -254,7 +254,7 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 2.28,
-					"saturation": 1.0576257373072626,
+					"saturation": 1.052157117239711,
 					"salesWages": 586.5
 				}
 			]
@@ -398,8 +398,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 7.811932950203477,
-					"saturation": 0.9669144004598458,
+					"averagePrice": 7.769181560949006,
+					"saturation": 0.9640811635755688,
 					"salesWages": 172.5
 				}
 			]
@@ -538,8 +538,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 14.660167754539302,
-					"saturation": 0.7595003581812377,
+					"averagePrice": 14.760067669986965,
+					"saturation": 0.7487363001825389,
 					"salesWages": 172.5
 				}
 			]
@@ -569,8 +569,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 144.6536300064748,
-					"saturation": 1.2255338303686127,
+					"averagePrice": 144.64737865028042,
+					"saturation": 1.2303072285732979,
 					"salesWages": 138
 				}
 			]
@@ -638,8 +638,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 322.92741683793884,
-					"saturation": 0.8833599129469359,
+					"averagePrice": 325.17615192062027,
+					"saturation": 0.8737299288273214,
 					"salesWages": 138
 				}
 			]
@@ -677,11 +677,11 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 106.5520031490553,
-					"saturation": 0.5126038330190383,
+					"averagePrice": 101.4915650552288,
+					"saturation": 0.5762122551624078,
 					"salesWages": 241.49999999999997,
-					"sellingSpeedMultiplier": 1.0229758812790717,
-					"sellingSpeedMultiplierUntil": "2026-12-24T19:00:00Z"
+					"sellingSpeedMultiplier": 0.3038978777153945,
+					"sellingSpeedMultiplierUntil": "2026-12-25T20:00:00Z"
 				}
 			]
 		},
@@ -828,8 +828,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 42.45609307666108,
-					"saturation": 1.3393056905290945,
+					"averagePrice": 43.02308230481098,
+					"saturation": 1.3217849128553745,
 					"salesWages": 138
 				}
 			]
@@ -959,8 +959,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 144.1325806168175,
-					"saturation": 0.9815382149937233,
+					"averagePrice": 147.38980206835149,
+					"saturation": 0.9130038774213066,
 					"salesWages": 241.49999999999997
 				}
 			]
@@ -1013,8 +1013,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 51.09854311080535,
-					"saturation": 0.8362433783742124,
+					"averagePrice": 51.13863040029598,
+					"saturation": 0.833859718095136,
 					"salesWages": 345
 				}
 			]
@@ -1090,8 +1090,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 40.994722864434564,
-					"saturation": 1.1516595681076363,
+					"averagePrice": 41.25916401790012,
+					"saturation": 1.148473354980119,
 					"salesWages": 310.5
 				}
 			]
@@ -1133,8 +1133,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 238.59498574897074,
-					"saturation": 0.962067379712181,
+					"averagePrice": 238.88308087291398,
+					"saturation": 0.9558620767314333,
 					"salesWages": 241.49999999999997
 				}
 			]
@@ -1176,8 +1176,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2804.653250489204,
-					"saturation": 0.6420182475279238,
+					"averagePrice": 2804.070808554949,
+					"saturation": 0.6400176929956606,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -1223,8 +1223,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 4118.645898434811,
-					"saturation": 0.6351139985886881,
+					"averagePrice": 4136.166394064581,
+					"saturation": 0.6264881117244818,
 					"salesWages": 379.50000000000006
 				}
 			]
@@ -1258,8 +1258,8 @@
 					"retailModelingQualityWeight": 0.3,
 					"profitPerBuildingLevel": 370,
 					"retailAdjustment": 1,
-					"averagePrice": 2.3075851256419093,
-					"saturation": 1.5009798395881035,
+					"averagePrice": 2.320863426867103,
+					"saturation": 1.5070761324236899,
 					"salesWages": 138
 				}
 			]
