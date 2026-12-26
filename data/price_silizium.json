@@ -3,50 +3,50 @@
 		{
 			"resourceId": 16,
 			"quality": 0,
-			"datetime": "2026-12-25T12:44:39.932273Z",
-			"price": 8.7
-		},
-		{
-			"resourceId": 16,
-			"quality": 1,
-			"datetime": "2026-12-25T12:36:33.647202Z",
-			"price": 8.9
-		},
-		{
-			"resourceId": 16,
-			"quality": 2,
-			"datetime": "2026-12-25T12:52:58.751387Z",
-			"price": 8.9
-		},
-		{
-			"resourceId": 16,
-			"quality": 3,
-			"datetime": "2026-12-25T12:33:49.52901Z",
+			"datetime": "2026-12-26T12:19:11.809825Z",
 			"price": 9.1
 		},
 		{
 			"resourceId": 16,
+			"quality": 1,
+			"datetime": "2026-12-26T12:11:54.773442Z",
+			"price": 9.2
+		},
+		{
+			"resourceId": 16,
+			"quality": 2,
+			"datetime": "2026-12-26T12:19:14.982361Z",
+			"price": 9.2
+		},
+		{
+			"resourceId": 16,
+			"quality": 3,
+			"datetime": "2026-12-26T12:02:07.646946Z",
+			"price": 9.3
+		},
+		{
+			"resourceId": 16,
 			"quality": 4,
-			"datetime": "2026-12-25T12:52:03.828249Z",
+			"datetime": "2026-12-26T12:16:40.75969Z",
 			"price": 9.3
 		},
 		{
 			"resourceId": 16,
 			"quality": 5,
-			"datetime": "2026-12-25T10:18:32.038049Z",
-			"price": 9.5
+			"datetime": "2026-12-26T11:39:11.614361Z",
+			"price": 9.4
 		},
 		{
 			"resourceId": 16,
 			"quality": 6,
-			"datetime": "2026-12-25T12:54:38.375379Z",
-			"price": 9.5
+			"datetime": "2026-12-26T11:50:40.8358Z",
+			"price": 9.6
 		},
 		{
 			"resourceId": 16,
 			"quality": 7,
-			"datetime": "2026-12-25T12:15:02.157689Z",
-			"price": 9.6
+			"datetime": "2026-12-26T11:58:56.632399Z",
+			"price": 9.5
 		},
 		{
 			"resourceId": 16,
@@ -57,26 +57,26 @@
 		{
 			"resourceId": 16,
 			"quality": 9,
-			"datetime": "2026-12-19T17:12:52.188117Z",
-			"price": 9.8
+			"datetime": "2026-12-26T01:40:26.645758Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 10,
-			"datetime": "2026-12-24T10:54:34.860921Z",
-			"price": 9.6
+			"datetime": "2026-12-25T19:03:49.285015Z",
+			"price": 9.7
 		},
 		{
 			"resourceId": 16,
 			"quality": 11,
-			"datetime": "2026-12-25T08:51:41.34863Z",
+			"datetime": "2026-12-25T21:02:03.106779Z",
 			"price": 9.8
 		},
 		{
 			"resourceId": 16,
 			"quality": 12,
-			"datetime": "2026-12-24T22:38:33.093344Z",
-			"price": 9.9
+			"datetime": "2026-12-26T11:52:01.541099Z",
+			"price": 9.7
 		}
 	]
 }
