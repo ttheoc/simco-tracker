@@ -3,68 +3,74 @@
 		{
 			"resourceId": 17,
 			"quality": 0,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.56457
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.425714
 		},
 		{
 			"resourceId": 17,
 			"quality": 1,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.65982
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.498617
 		},
 		{
 			"resourceId": 17,
 			"quality": 2,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.671844
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.591818
 		},
 		{
 			"resourceId": 17,
 			"quality": 3,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.804892
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.652357
 		},
 		{
 			"resourceId": 17,
 			"quality": 4,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.904558
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.702993
 		},
 		{
 			"resourceId": 17,
 			"quality": 5,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 17.00718
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.851084
 		},
 		{
 			"resourceId": 17,
 			"quality": 6,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 16.945679
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 16.770596
 		},
 		{
 			"resourceId": 17,
 			"quality": 7,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 17.095324
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 17.128141
 		},
 		{
 			"resourceId": 17,
 			"quality": 8,
-			"datetime": "2026-12-21T00:00:00Z",
-			"vwap": 17.5
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 18.033455
 		},
 		{
 			"resourceId": 17,
 			"quality": 9,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 17.234
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 19.623955
 		},
 		{
 			"resourceId": 17,
 			"quality": 10,
-			"datetime": "2026-12-26T00:00:00Z",
-			"vwap": 17.224669
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 18.229683
+		},
+		{
+			"resourceId": 17,
+			"quality": 11,
+			"datetime": "2026-12-27T00:00:00Z",
+			"vwap": 21.75
 		},
 		{
 			"resourceId": 17,
