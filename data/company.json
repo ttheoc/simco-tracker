@@ -9,10 +9,10 @@
 		"year": 2020,
 		"dateJoined": "2020-12-10T21:30:27.78274Z",
 		"country": "DE",
-		"rank": 396,
-		"evaRank": 23739,
+		"rank": 400,
+		"evaRank": 23740,
 		"rating": "AAA",
-		"value": 1120014204,
+		"value": 1119283117,
 		"buildingValue": 17964150,
 		"totalBuildings": 18,
 		"workers": 21300,
@@ -114,6 +114,6 @@
 		"productionModifier": 15,
 		"salesModifier": -3,
 		"recreationBonus": 3,
-		"updatedAt": "2026-12-29T00:00:00Z"
+		"updatedAt": "2026-12-30T00:00:00Z"
 	}
 }
